@@ -58,9 +58,17 @@ jobs:
         run: uv run darija-agent eval --provider mock --min-pass 0.95 --results-dir /tmp/results --report /tmp/REPORT.md
       - name: Eval summary
         run: cat /tmp/REPORT.md >> "$GITHUB_STEP_SUMMARY"
-      - name: Eval with a free LLM (only when a key secret is configured)
-        if: env.GEMINI_API_KEY != ''
-        run: uv run darija-agent eval --provider gemini --results-dir /tmp/results --report /tmp/REPORT.md && cat /tmp/REPORT.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Eval with a free LLM (non-gating; skipped on fork PRs)
+        # Gemini's free tier can 429/503; this is a summary, not a merge gate.
+        # Fork PRs never get repository secrets; skip them explicitly anyway.
+        if: >
+          env.GEMINI_API_KEY != '' &&
+          (github.event_name != 'pull_request' ||
+           github.event.pull_request.head.repo.full_name == github.repository)
+        continue-on-error: true
+        run: |
+          uv run darija-agent eval --provider gemini --results-dir /tmp/results --report /tmp/REPORT.md
+          cat /tmp/REPORT.md >> "$GITHUB_STEP_SUMMARY"
 
   docker:
     runs-on: ubuntu-latest
