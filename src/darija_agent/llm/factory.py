@@ -2,7 +2,7 @@
 
 Presets (``DARIJA_PROVIDER`` / key variable / default model):
 
-* ``gemini``     - ``GEMINI_API_KEY``     - ``gemini-3.8-flash`` (Google AI Studio free tier)
+* ``gemini``     - ``GEMINI_API_KEY``     - ``gemini-3.5-flash-lite`` (Google AI Studio free tier)
 * ``groq``       - ``GROQ_API_KEY``       - ``openai/gpt-oss-120b`` (Groq free plan)
 * ``openrouter`` - ``OPENROUTER_API_KEY`` - ``google/gemma-4-31b-it:free``
 * ``ollama``     - no key, local          - ``qwen3.5:9b`` (``OLLAMA_HOST`` to point elsewhere)
@@ -45,11 +45,11 @@ PRESETS: dict[str, ProviderPreset] = {
     "gemini": ProviderPreset(
         "https://generativelanguage.googleapis.com/v1beta/openai",
         "GEMINI_API_KEY",
-        "gemini-3.8-flash",
+        "gemini-3.5-flash-lite",
         free=True,
         rpm=10,
         key_url="https://aistudio.google.com/apikey",
-        alt_models=("gemini-3.5-flash-lite", "gemini-4-hydrogen"),
+        alt_models=("gemini-3.8-flash", "gemini-3.6-flash", "gemini-flash-latest"),
     ),
     "groq": ProviderPreset(
         "https://api.groq.com/openai/v1",
