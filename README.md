@@ -58,7 +58,7 @@ Set **one** key and the agent picks it up on its own (free providers are tried f
 
 | Provider | Get a key | Env var | Default model | Notes |
 |---|---|---|---|---|
-| **Google Gemini** (default) | [aistudio.google.com/apikey](https://aistudio.google.com/apikey) | `GEMINI_API_KEY` | `gemini-3.8-flash` | Free tier on Google AI Studio, OpenAI-compatible endpoint `generativelanguage.googleapis.com/v1beta/openai/`. Alternatives: `gemini-3.5-flash-lite`, `gemini-4-hydrogen` |
+| **Google Gemini** (default) | [aistudio.google.com/apikey](https://aistudio.google.com/apikey) | `GEMINI_API_KEY` | `gemini-3.5-flash-lite` | Free tier on Google AI Studio, OpenAI-compatible endpoint `generativelanguage.googleapis.com/v1beta/openai/`. Checked against the API in December 2026: this is the flash model Google now points new keys at. `gemini-3.8-flash` and `gemini-flash-latest` were returning 503 (high demand) during that check; `gemini-2.5-flash` is 404 for new users. Override with `-m gemini-3.8-flash` or `gemini-3.6-flash` when they are available. |
 | **Groq** | [console.groq.com/keys](https://console.groq.com/keys) | `GROQ_API_KEY` | `openai/gpt-oss-120b` | Free plan; Groq lists 30 RPM / 1K RPD for this model. Alternatives: `openai/gpt-oss-20b`, `qwen/qwen3.8-27b` |
 | **OpenRouter** | [openrouter.ai/settings/keys](https://openrouter.ai/settings/keys) | `OPENROUTER_API_KEY` | `google/gemma-4-31b-it:free` | Any `:free` model with tool support, e.g. `nvidia/nemotron-3-ultra-550b-a55b:free` |
 | **Ollama** (local, no key) | [ollama.com/download](https://ollama.com/download) | none | `qwen3.5:9b` | `ollama pull qwen3.5:9b`, then `DARIJA_PROVIDER=ollama`. Set `OLLAMA_HOST` for a remote box. `qwen2.5:7b` and `gemma4:12b` also work |
@@ -165,7 +165,7 @@ Network tools go through a `JsonHttp` interface with three implementations: `Liv
 > These are **real outputs of the offline mock provider** (deterministic, rule-based,
 > template replies) from the eval run against recorded fixtures for 2026-12-07. They show
 > the full loop: script detection, tool choice, arguments, grounding and reply script.
-> Real-model transcripts will be added once a key is configured (see [Evals](#evals)).
+> A labelled Gemini run is in the [Evals](#evals) section.
 
 | You write | Tool call | Reply (mock) |
 |---|---|---|
@@ -209,15 +209,30 @@ provider run so far:
 | Provider | Model | Pass | Tool | Args | Script | Grounded | Avg latency |
 |---|---|---|---|---|---|---|---|
 | mock | `mock-darija-rules` | **100%** | 100% | 100% | 100% | 100% | 3 ms |
-| gemini | `gemini-3.8-flash` | *pending: no key yet* | | | | | |
+| gemini | `gemini-3.5-flash-lite` | **97%** (37/38) | 100% | 100% | 97% | 100% | 12 s |
 | groq | `openai/gpt-oss-120b` | *pending: no key yet* | | | | | |
 | openrouter | `google/gemma-4-31b-it:free` | *pending: no key yet* | | | | | |
 | ollama | `qwen3.5:9b` | *pending: not run yet* | | | | | |
 
 > The mock's 100% checks the **harness and the agent plumbing**, not language
-> understanding. Its rules were written alongside this eval set. The real-model rows are
-> left empty on purpose: no numbers are published until a run produces them. CI also runs
-> the Gemini eval automatically when a `GEMINI_API_KEY` repository secret is set.
+> understanding. Its rules were written alongside this eval set. The Gemini row is from a
+> live run on 2026-12-07 (Africa/Algiers) against `gemini-3.5-flash-lite`, with tools
+> replaying the same fixtures as the mock. The only miss was `calc-percent` (`15% * 8000
+> = ?`): the model called the calculator correctly and answered `1200`, but the script
+> check expects Latin text and a digits-only reply is classified as script-unknown. Tool
+> choice, arguments and grounding were 100%. Latency includes the free-tier client-side
+> cap of 10 requests/minute. Groq, OpenRouter and Ollama rows stay pending until a run
+> produces them. CI also runs the Gemini eval (non-gating, so a 429 cannot fail the
+> build) when a `GEMINI_API_KEY` repository secret is set.
+
+Real Gemini replies from that run (not the mock):
+
+| You write | Tool call | Reply (`gemini-3.5-flash-lite`) |
+|---|---|---|
+| `wesh khoya, chhal sa3a l3cha f Oran?` | `prayer_times(city="Oran")` | Wesh khoya! Slaat l3cha f Oran lyoum rah tkon 3la 19:15 nchallah. Ktef 3lina ila 7tajet ay 7aja okhra! |
+| `الجو كيفاش في قسنطينة ليوم؟` | `weather(city="قسنطينة")` | الجو في قسنطينة راهو صافي شوية ودرجات الحرارة راهي حوالي 10 درجات، وراني نتوقع انخفاض مع الصباح. ربي يكون في العون! |
+| `chhal 100 euro b dinar lyoum?` | `convert_currency(100, EUR→DZD)` | 100 euro tji sekitar 15,009 DZD belseme b souq الرسمي (official rate). Ama fel ssoq ta3 l'square, sserf ykon kbir 3la hada! |
+| `chhal sa3a lmaghreb f Oran?` → `w f Annaba?` (memory) | `prayer_times(city="Annaba")` | F Annaba, waqt lmaghreb lyoma ykon 3la 17:12. Rabi ykabel salatna! |
 
 ## Web UI and deployment
 
