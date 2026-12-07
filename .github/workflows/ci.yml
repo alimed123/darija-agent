@@ -1,0 +1,76 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - run: uv sync --locked
+      - name: ruff
+        run: uv run ruff check . && uv run ruff format --check .
+      - name: mypy (strict)
+        run: uv run mypy
+
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python: ["3.12", "3.13"]
+        include:
+          - os: windows-latest
+            python: "3.12"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: uv sync --locked
+      - name: pytest
+        run: uv run pytest --cov --cov-report=term --cov-report=xml --cov-fail-under=90
+        env:
+          PYTHONUTF8: "1"
+
+  evals:
+    runs-on: ubuntu-latest
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - run: uv sync --locked
+      - name: Eval suite against the offline mock provider
+        run: uv run darija-agent eval --provider mock --min-pass 0.95 --results-dir /tmp/results --report /tmp/REPORT.md
+      - name: Eval summary
+        run: cat /tmp/REPORT.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Eval with a free LLM (only when a key secret is configured)
+        if: env.GEMINI_API_KEY != ''
+        run: uv run darija-agent eval --provider gemini --results-dir /tmp/results --report /tmp/REPORT.md && cat /tmp/REPORT.md >> "$GITHUB_STEP_SUMMARY"
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t darija-agent .
+      - name: Smoke test
+        run: |
+          docker run -d --name app -p 7860:7860 darija-agent
+          for i in $(seq 1 30); do curl -fs localhost:7860/api/health && break; sleep 1; done
+          curl -fs -X POST localhost:7860/api/chat -H 'content-type: application/json' \
+            -d '{"message":"wilaya 31 chkoun?"}' | tee /dev/stderr | grep -q Oran
