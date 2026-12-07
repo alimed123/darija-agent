@@ -1,0 +1,950 @@
+{
+ "provider": "mock",
+ "model": "mock-darija-rules",
+ "started_at": "2026-12-07T19:48:39+01:00",
+ "cases": [
+  {
+   "id": "prayer-arabizi-isha-oran",
+   "category": "prayer",
+   "prompt": "wesh khoya, chhal sa3a l3cha f Oran?",
+   "reply": "Adan l3cha f Oran nhar 2026-12-07 3la 19:15 inchallah.",
+   "tool_calls": [
+    {
+     "name": "prayer_times",
+     "arguments": {
+      "city": "Oran"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": true
+   },
+   "passed": true,
+   "latency_ms": 12.6,
+   "tokens": 695,
+   "error": null
+  },
+  {
+   "id": "prayer-arabic-maghrib-constantine",
+   "category": "prayer",
+   "prompt": "وقتاش المغرب ليوم في قسنطينة؟",
+   "reply": "أذان المغرب في قسنطينة نهار 2026-12-07 على 17:18 إن شاء الله.",
+   "tool_calls": [
+    {
+     "name": "prayer_times",
+     "arguments": {
+      "city": "Constantine"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 3.9,
+   "tokens": 676,
+   "error": null
+  },
+  {
+   "id": "prayer-french-tlemcen",
+   "category": "prayer",
+   "prompt": "Horaires de prière à Tlemcen aujourd'hui svp",
+   "reply": "Horaires de prière à Tlemcen le 2026-12-07 : Fajr 06:30, Dhuhr 12:57, Asr 15:36, Maghrib 17:54, Isha 19:19.",
+   "tool_calls": [
+    {
+     "name": "prayer_times",
+     "arguments": {
+      "city": "Tlemcen"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 4.6,
+   "tokens": 635,
+   "error": null
+  },
+  {
+   "id": "prayer-msa-algiers-fajr",
+   "category": "prayer",
+   "prompt": "ما هو موعد صلاة الفجر في الجزائر العاصمة؟",
+   "reply": "أذان الفجر في الجزائر نهار 2026-12-07 على 06:15 إن شاء الله.",
+   "tool_calls": [
+    {
+     "name": "prayer_times",
+     "arguments": {
+      "city": "Alger"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 4.4,
+   "tokens": 680,
+   "error": null
+  },
+  {
+   "id": "prayer-arabizi-fjer-setif",
+   "category": "prayer",
+   "prompt": "lfjer f Stif wa9tach?",
+   "reply": "Adan lfjer f Sétif nhar 2026-12-07 3la 06:04 inchallah.",
+   "tool_calls": [
+    {
+     "name": "prayer_times",
+     "arguments": {
+      "city": "Sétif"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 2.6,
+   "tokens": 690,
+   "error": null
+  },
+  {
+   "id": "prayer-codeswitch-annaba",
+   "category": "prayer",
+   "prompt": "salam, les horaires ta3 sla f 3annaba lyoum?",
+   "reply": "Aw9at sla f Annaba nhar 2026-12-07: lfjer 05:56, dhohr 12:20, l3asr 14:54, lmaghreb 17:12, l3cha 18:39.",
+   "tool_calls": [
+    {
+     "name": "prayer_times",
+     "arguments": {
+      "city": "Annaba"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 3.1,
+   "tokens": 765,
+   "error": null
+  },
+  {
+   "id": "prayer-english-bejaia",
+   "category": "prayer",
+   "prompt": "What time is Maghrib prayer in Bejaia today?",
+   "reply": "Maghrib prayer in Béjaïa on 2026-12-07 is at 17:23.",
+   "tool_calls": [
+    {
+     "name": "prayer_times",
+     "arguments": {
+      "city": "Béjaïa"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 3.7,
+   "tokens": 625,
+   "error": null
+  },
+  {
+   "id": "prayer-arabic-dhuhr-ouargla",
+   "category": "prayer",
+   "prompt": "واش من ساعة الظهر في ورقلة؟",
+   "reply": "أذان الظهر في ورقلة نهار 2026-12-07 على 12:30 إن شاء الله.",
+   "tool_calls": [
+    {
+     "name": "prayer_times",
+     "arguments": {
+      "city": "Ouargla"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 3.5,
+   "tokens": 672,
+   "error": null
+  },
+  {
+   "id": "weather-arabizi-oran-tomorrow",
+   "category": "weather",
+   "prompt": "kifach ljaw ghodwa f Wahran?",
+   "reply": "Ghodwa f Oran: chwiya s7ab, bin 6.8° w 17.4°, chance ta3 chta 0%.",
+   "tool_calls": [
+    {
+     "name": "weather",
+     "arguments": {
+      "city": "Oran",
+      "days": 2
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 2.4,
+   "tokens": 776,
+   "error": null
+  },
+  {
+   "id": "weather-arabic-constantine",
+   "category": "weather",
+   "prompt": "الجو كيفاش في قسنطينة ليوم؟",
+   "reply": "الجو في قسنطينة دركا: صحو شوية، 10.0 درجة (تحس بـ 8.9). ليوم بين -1.8 و 14.0 درجة، واحتمال الشتا 0 بالمية.",
+   "tool_calls": [
+    {
+     "name": "weather",
+     "arguments": {
+      "city": "Constantine",
+      "days": 1
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 2.5,
+   "tokens": 725,
+   "error": null
+  },
+  {
+   "id": "weather-french-algiers",
+   "category": "weather",
+   "prompt": "Quel temps fait-il à Alger ?",
+   "reply": "À Alger en ce moment : ciel dégagé, 14.5 °C (ressenti 14.2 °C). Aujourd'hui entre 9.5° et 19.4°, risque de pluie 0 %.",
+   "tool_calls": [
+    {
+     "name": "weather",
+     "arguments": {
+      "city": "Alger",
+      "days": 1
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 2.7,
+   "tokens": 666,
+   "error": null
+  },
+  {
+   "id": "weather-codeswitch-tizi",
+   "category": "weather",
+   "prompt": "la météo f Tizi Ouzou, rah ychti wela la?",
+   "reply": "Ljaw f Tizi Ouzou dorka: sa7wa, 10.7°C (t7ess b 9.5°). Lyoum bin 0.6° w 17.8°, chance ta3 chta 0%.",
+   "tool_calls": [
+    {
+     "name": "weather",
+     "arguments": {
+      "city": "Tizi Ouzou",
+      "days": 1
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 2.8,
+   "tokens": 799,
+   "error": null
+  },
+  {
+   "id": "weather-msa-ghardaia",
+   "category": "weather",
+   "prompt": "ما حالة الطقس في غرداية الآن؟",
+   "reply": "الطقس في غرداية الآن: صحو، ودرجة الحرارة 9.8. الصغرى 1.6 والكبرى 13.6، واحتمال الأمطار 0 بالمئة.",
+   "tool_calls": [
+    {
+     "name": "weather",
+     "arguments": {
+      "city": "Ghardaïa",
+      "days": 1
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 2.5,
+   "tokens": 738,
+   "error": null
+  },
+  {
+   "id": "weather-english-tamanrasset",
+   "category": "weather",
+   "prompt": "Is it hot in Tamanrasset right now?",
+   "reply": "In Tamanrasset right now: clear sky, 14.6°C (feels like 9.8°C). Today 6.1°–20.6°C, 0% chance of rain.",
+   "tool_calls": [
+    {
+     "name": "weather",
+     "arguments": {
+      "city": "Tamanrasset",
+      "days": 1
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 2.6,
+   "tokens": 670,
+   "error": null
+  },
+  {
+   "id": "fx-arabizi-euro",
+   "category": "currency",
+   "prompt": "chhal 100 euro b dinar lyoum?",
+   "reply": "100 EUR = 15,009.27 DZD (prix officiel, 2026-12-07). Rod balek, sarf ta3 square ykhtalef.",
+   "tool_calls": [
+    {
+     "name": "convert_currency",
+     "arguments": {
+      "amount": 100.0,
+      "from_currency": "EUR",
+      "to_currency": "DZD"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": true
+   },
+   "passed": true,
+   "latency_ms": 2.8,
+   "tokens": 749,
+   "error": null
+  },
+  {
+   "id": "fx-arabic-dollar",
+   "category": "currency",
+   "prompt": "شحال يسوى 50 دولار بالدينار؟",
+   "reply": "50 دولار = 6,940.1 دينار (السعر الرسمي، 2026-12-07). رد بالك: سعر السكوار يختلف.",
+   "tool_calls": [
+    {
+     "name": "convert_currency",
+     "arguments": {
+      "amount": 50.0,
+      "from_currency": "USD",
+      "to_currency": "DZD"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 2.4,
+   "tokens": 672,
+   "error": null
+  },
+  {
+   "id": "fx-french-dzd-to-eur",
+   "category": "currency",
+   "prompt": "Combien font 20000 dinars en euros ?",
+   "reply": "20,000 DZD = 133.26 EUR (taux officiel, 2026-12-07). Le taux du marché parallèle (square) est différent.",
+   "tool_calls": [
+    {
+     "name": "convert_currency",
+     "arguments": {
+      "amount": 20000.0,
+      "from_currency": "DZD",
+      "to_currency": "EUR"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 2.3,
+   "tokens": 626,
+   "error": null
+  },
+  {
+   "id": "fx-arabizi-dzd-to-eur",
+   "category": "currency",
+   "prompt": "3andi 5000 da, chhal ydirou b l'euro?",
+   "reply": "5,000 DZD = 33.31 EUR (prix officiel, 2026-12-07). Rod balek, sarf ta3 square ykhtalef.",
+   "tool_calls": [
+    {
+     "name": "convert_currency",
+     "arguments": {
+      "amount": 5000.0,
+      "from_currency": "DZD",
+      "to_currency": "EUR"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 2.8,
+   "tokens": 700,
+   "error": null
+  },
+  {
+   "id": "fx-english-gbp",
+   "category": "currency",
+   "prompt": "Convert 30 pounds to Algerian dinars",
+   "reply": "30 GBP = 5,399.17 DZD (official rate, 2026-12-07). The parallel 'square' market rate is different.",
+   "tool_calls": [
+    {
+     "name": "convert_currency",
+     "arguments": {
+      "amount": 30.0,
+      "from_currency": "GBP",
+      "to_currency": "DZD"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 2.4,
+   "tokens": 677,
+   "error": null
+  },
+  {
+   "id": "fx-arabic-sarf-default",
+   "category": "currency",
+   "prompt": "شحال الصرف تاع الأورو ليوم؟",
+   "reply": "1 أورو = 150.09 دينار (السعر الرسمي، 2026-12-07). رد بالك: سعر السكوار يختلف.",
+   "tool_calls": [
+    {
+     "name": "convert_currency",
+     "arguments": {
+      "amount": 1.0,
+      "from_currency": "EUR",
+      "to_currency": "DZD"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 16.3,
+   "tokens": 670,
+   "error": null
+  },
+  {
+   "id": "wilaya-arabizi-code",
+   "category": "wilaya",
+   "prompt": "wilaya 31 chkoun hiya?",
+   "reply": "Wilaya 31 hiya Oran.",
+   "tool_calls": [
+    {
+     "name": "wilaya_lookup",
+     "arguments": {
+      "query": "31"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": true
+   },
+   "passed": true,
+   "latency_ms": 2.3,
+   "tokens": 691,
+   "error": null
+  },
+  {
+   "id": "wilaya-arabic-code",
+   "category": "wilaya",
+   "prompt": "ولاية رقم 16 شنو هي؟",
+   "reply": "ولاية الجزائر رقمها 16.",
+   "tool_calls": [
+    {
+     "name": "wilaya_lookup",
+     "arguments": {
+      "query": "16"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": true
+   },
+   "passed": true,
+   "latency_ms": 2.0,
+   "tokens": 617,
+   "error": null
+  },
+  {
+   "id": "wilaya-french-name",
+   "category": "wilaya",
+   "prompt": "Quel est le code de la wilaya de Tizi Ouzou ?",
+   "reply": "La wilaya 15 est Tizi Ouzou (تيزي وزو).",
+   "tool_calls": [
+    {
+     "name": "wilaya_lookup",
+     "arguments": {
+      "query": "Tizi Ouzou"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": true
+   },
+   "passed": true,
+   "latency_ms": 2.2,
+   "tokens": 580,
+   "error": null
+  },
+  {
+   "id": "wilaya-new-58",
+   "category": "wilaya",
+   "prompt": "wilaya 58 wesh smitha?",
+   "reply": "Wilaya 58 hiya El Meniaa.",
+   "tool_calls": [
+    {
+     "name": "wilaya_lookup",
+     "arguments": {
+      "query": "58"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": true
+   },
+   "passed": true,
+   "latency_ms": 2.1,
+   "tokens": 693,
+   "error": null
+  },
+  {
+   "id": "wilaya-english-ghardaia",
+   "category": "wilaya",
+   "prompt": "What is the wilaya code of Ghardaia?",
+   "reply": "Wilaya 47 is Ghardaïa (غرداية).",
+   "tool_calls": [
+    {
+     "name": "wilaya_lookup",
+     "arguments": {
+      "query": "Ghardaïa"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": true
+   },
+   "passed": true,
+   "latency_ms": 2.4,
+   "tokens": 627,
+   "error": null
+  },
+  {
+   "id": "date-arabizi-hijri-today",
+   "category": "date",
+   "prompt": "wach men nhar lyoum f lhijri?",
+   "reply": "Lyoum letnin 2026-12-07, w f lhijri 27 Jumada al-Akhirah 1448 AH.",
+   "tool_calls": [
+    {
+     "name": "date_info",
+     "arguments": {},
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": null,
+    "script": true,
+    "grounded": true
+   },
+   "passed": true,
+   "latency_ms": 2.3,
+   "tokens": 687,
+   "error": null
+  },
+  {
+   "id": "date-arabic-today",
+   "category": "date",
+   "prompt": "شحال التاريخ ليوم بالهجري؟",
+   "reply": "ليوم الاثنين 2026-12-07، ويوافق 27 جمادى الآخرة 1448 هجري.",
+   "tool_calls": [
+    {
+     "name": "date_info",
+     "arguments": {},
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": null,
+    "script": true,
+    "grounded": true
+   },
+   "passed": true,
+   "latency_ms": 2.2,
+   "tokens": 662,
+   "error": null
+  },
+  {
+   "id": "date-french-convert",
+   "category": "date",
+   "prompt": "Le 2027-02-08 correspond à quelle date hijri ?",
+   "reply": "Le 2027-02-08 (lundi) correspond au 1 Ramadan 1448 AH.",
+   "tool_calls": [
+    {
+     "name": "date_info",
+     "arguments": {
+      "date": "2027-02-08",
+      "calendar": "gregorian"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 2.8,
+   "tokens": 621,
+   "error": null
+  },
+  {
+   "id": "date-english-ramadan",
+   "category": "date",
+   "prompt": "Convert hijri date 1448-09-01 to gregorian",
+   "reply": "2027-02-08 (Monday) is 1 Ramadan 1448 AH.",
+   "tool_calls": [
+    {
+     "name": "date_info",
+     "arguments": {
+      "date": "1448-09-01",
+      "calendar": "hijri"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 2.6,
+   "tokens": 668,
+   "error": null
+  },
+  {
+   "id": "calc-arabizi",
+   "category": "calculator",
+   "prompt": "chhal ydir 1500*12?",
+   "reply": "L7sab: 1500*12 = 18,000",
+   "tool_calls": [
+    {
+     "name": "calculator",
+     "arguments": {
+      "expression": "1500*12"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": null,
+    "script": true,
+    "grounded": true
+   },
+   "passed": true,
+   "latency_ms": 2.4,
+   "tokens": 612,
+   "error": null
+  },
+  {
+   "id": "calc-french-words",
+   "category": "calculator",
+   "prompt": "Combien font 250 plus 40 ?",
+   "reply": "Résultat : 250+40 = 290",
+   "tool_calls": [
+    {
+     "name": "calculator",
+     "arguments": {
+      "expression": "250+40"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": null,
+    "script": true,
+    "grounded": true
+   },
+   "passed": true,
+   "latency_ms": 2.0,
+   "tokens": 537,
+   "error": null
+  },
+  {
+   "id": "calc-arabic",
+   "category": "calculator",
+   "prompt": "احسبلي 3500 × 4",
+   "reply": "الحساب: 3500*4 = 14,000",
+   "tool_calls": [
+    {
+     "name": "calculator",
+     "arguments": {
+      "expression": "3500*4"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": null,
+    "script": true,
+    "grounded": true
+   },
+   "passed": true,
+   "latency_ms": 2.3,
+   "tokens": 589,
+   "error": null
+  },
+  {
+   "id": "calc-percent",
+   "category": "calculator",
+   "prompt": "15% * 8000 = ?",
+   "reply": "Résultat : 15%*8000 = 1,200",
+   "tool_calls": [
+    {
+     "name": "calculator",
+     "arguments": {
+      "expression": "15%*8000"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": null,
+    "script": true,
+    "grounded": true
+   },
+   "passed": true,
+   "latency_ms": 2.3,
+   "tokens": 562,
+   "error": null
+  },
+  {
+   "id": "chat-greeting-arabizi",
+   "category": "no_tool",
+   "prompt": "salam khoya, labas?",
+   "reply": "Salam! Rani hna n3awnek: aw9at sla, ljaw, sarf, lwilayat, tarikh w l7sab. Wesh t7eb?",
+   "tool_calls": [],
+   "checks": {
+    "tool": true,
+    "args": null,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 2.0,
+   "tokens": 316,
+   "error": null
+  },
+  {
+   "id": "chat-thanks-arabic",
+   "category": "no_tool",
+   "prompt": "يعطيك الصحة خويا",
+   "reply": "بلا مزية! كاين حاجة أخرى؟",
+   "tool_calls": [],
+   "checks": {
+    "tool": true,
+    "args": null,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 1.6,
+   "tokens": 290,
+   "error": null
+  },
+  {
+   "id": "chat-greeting-french",
+   "category": "no_tool",
+   "prompt": "Bonjour, tu peux m'aider ?",
+   "reply": "Bonjour ! Je peux vous aider : horaires de prière, météo, change, wilayas, dates et calculs.",
+   "tool_calls": [],
+   "checks": {
+    "tool": true,
+    "args": null,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 1.9,
+   "tokens": 281,
+   "error": null
+  },
+  {
+   "id": "memory-followup-city",
+   "category": "memory",
+   "prompt": "w f Annaba?",
+   "reply": "Aw9at sla f Annaba nhar 2026-12-07: lfjer 05:56, dhohr 12:20, l3asr 14:54, lmaghreb 17:12, l3cha 18:39.",
+   "tool_calls": [
+    {
+     "name": "prayer_times",
+     "arguments": {
+      "city": "Annaba"
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 2.3,
+   "tokens": 898,
+   "error": null
+  },
+  {
+   "id": "memory-followup-weather-arabic",
+   "category": "memory",
+   "prompt": "وفي سطيف؟",
+   "reply": "الجو في سطيف دركا: صحو، 5.1 درجة (تحس بـ 2.4). ليوم بين -0.6 و 11.2 درجة، واحتمال الشتا 0 بالمية.",
+   "tool_calls": [
+    {
+     "name": "weather",
+     "arguments": {
+      "city": "Sétif",
+      "days": 1
+     },
+     "ok": true
+    }
+   ],
+   "checks": {
+    "tool": true,
+    "args": true,
+    "script": true,
+    "grounded": null
+   },
+   "passed": true,
+   "latency_ms": 3.0,
+   "tokens": 993,
+   "error": null
+  }
+ ]
+}

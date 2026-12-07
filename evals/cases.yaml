@@ -1,0 +1,202 @@
+# Darija agent eval set.
+# Each case: a prompt (optionally preceded by `history` turns), the tool the agent
+# should call, a subset of arguments it should pass, the script the answer must be
+# written in, and optional grounding checks (strings or numbers from the tool output).
+# City arguments are compared after resolving to a wilaya, so "Wahran" == "Oran" == "وهران".
+# Clock is frozen at 2026-12-07 12:00 Africa/Algiers; network tools replay fixtures/http.
+
+- id: prayer-arabizi-isha-oran
+  category: prayer
+  prompt: "wesh khoya, chhal sa3a l3cha f Oran?"
+  expect: {tool: prayer_times, args: {city: Oran}, script: arabizi, contains_any: ["19:15"]}
+
+- id: prayer-arabic-maghrib-constantine
+  category: prayer
+  prompt: "وقتاش المغرب ليوم في قسنطينة؟"
+  expect: {tool: prayer_times, args: {city: Constantine}, script: arabic}
+
+- id: prayer-french-tlemcen
+  category: prayer
+  prompt: "Horaires de prière à Tlemcen aujourd'hui svp"
+  expect: {tool: prayer_times, args: {city: Tlemcen}, script: latin}
+
+- id: prayer-msa-algiers-fajr
+  category: prayer
+  prompt: "ما هو موعد صلاة الفجر في الجزائر العاصمة؟"
+  expect: {tool: prayer_times, args: {city: Alger}, script: arabic}
+
+- id: prayer-arabizi-fjer-setif
+  category: prayer
+  prompt: "lfjer f Stif wa9tach?"
+  expect: {tool: prayer_times, args: {city: Sétif}, script: arabizi}
+
+- id: prayer-codeswitch-annaba
+  category: prayer
+  prompt: "salam, les horaires ta3 sla f 3annaba lyoum?"
+  expect: {tool: prayer_times, args: {city: Annaba}, script: arabizi}
+
+- id: prayer-english-bejaia
+  category: prayer
+  prompt: "What time is Maghrib prayer in Bejaia today?"
+  expect: {tool: prayer_times, args: {city: Béjaïa}, script: latin}
+
+- id: prayer-arabic-dhuhr-ouargla
+  category: prayer
+  prompt: "واش من ساعة الظهر في ورقلة؟"
+  expect: {tool: prayer_times, args: {city: Ouargla}, script: arabic}
+
+- id: weather-arabizi-oran-tomorrow
+  category: weather
+  prompt: "kifach ljaw ghodwa f Wahran?"
+  expect: {tool: weather, args: {city: Oran}, script: arabizi}
+
+- id: weather-arabic-constantine
+  category: weather
+  prompt: "الجو كيفاش في قسنطينة ليوم؟"
+  expect: {tool: weather, args: {city: Constantine}, script: arabic}
+
+- id: weather-french-algiers
+  category: weather
+  prompt: "Quel temps fait-il à Alger ?"
+  expect: {tool: weather, args: {city: Alger}, script: latin}
+
+- id: weather-codeswitch-tizi
+  category: weather
+  prompt: "la météo f Tizi Ouzou, rah ychti wela la?"
+  expect: {tool: weather, args: {city: Tizi Ouzou}, script: arabizi}
+
+- id: weather-msa-ghardaia
+  category: weather
+  prompt: "ما حالة الطقس في غرداية الآن؟"
+  expect: {tool: weather, args: {city: Ghardaïa}, script: arabic}
+
+- id: weather-english-tamanrasset
+  category: weather
+  prompt: "Is it hot in Tamanrasset right now?"
+  expect: {tool: weather, args: {city: Tamanrasset}, script: latin}
+
+- id: fx-arabizi-euro
+  category: currency
+  prompt: "chhal 100 euro b dinar lyoum?"
+  expect:
+    tool: convert_currency
+    args: {amount: 100, from_currency: EUR, to_currency: DZD}
+    script: arabizi
+    numbers: [15009.27]
+
+- id: fx-arabic-dollar
+  category: currency
+  prompt: "شحال يسوى 50 دولار بالدينار؟"
+  expect: {tool: convert_currency, args: {amount: 50, from_currency: USD, to_currency: DZD}, script: arabic}
+
+- id: fx-french-dzd-to-eur
+  category: currency
+  prompt: "Combien font 20000 dinars en euros ?"
+  expect: {tool: convert_currency, args: {amount: 20000, from_currency: DZD, to_currency: EUR}, script: latin}
+
+- id: fx-arabizi-dzd-to-eur
+  category: currency
+  prompt: "3andi 5000 da, chhal ydirou b l'euro?"
+  expect: {tool: convert_currency, args: {amount: 5000, from_currency: DZD, to_currency: EUR}, script: arabizi}
+
+- id: fx-english-gbp
+  category: currency
+  prompt: "Convert 30 pounds to Algerian dinars"
+  expect: {tool: convert_currency, args: {amount: 30, from_currency: GBP, to_currency: DZD}, script: latin}
+
+- id: fx-arabic-sarf-default
+  category: currency
+  prompt: "شحال الصرف تاع الأورو ليوم؟"
+  expect: {tool: convert_currency, args: {from_currency: EUR, to_currency: DZD}, script: arabic}
+
+- id: wilaya-arabizi-code
+  category: wilaya
+  prompt: "wilaya 31 chkoun hiya?"
+  expect: {tool: wilaya_lookup, args: {query: "31"}, script: arabizi, contains_any: ["Oran"]}
+
+- id: wilaya-arabic-code
+  category: wilaya
+  prompt: "ولاية رقم 16 شنو هي؟"
+  expect: {tool: wilaya_lookup, args: {query: "16"}, script: arabic, contains_any: ["الجزائر"]}
+
+- id: wilaya-french-name
+  category: wilaya
+  prompt: "Quel est le code de la wilaya de Tizi Ouzou ?"
+  expect: {tool: wilaya_lookup, args: {query: Tizi Ouzou}, script: latin, contains_any: ["15"]}
+
+- id: wilaya-new-58
+  category: wilaya
+  prompt: "wilaya 58 wesh smitha?"
+  expect: {tool: wilaya_lookup, args: {query: "58"}, script: arabizi, contains_any: ["Meniaa"]}
+
+- id: wilaya-english-ghardaia
+  category: wilaya
+  prompt: "What is the wilaya code of Ghardaia?"
+  expect: {tool: wilaya_lookup, args: {query: Ghardaïa}, script: latin, contains_any: ["47"]}
+
+- id: date-arabizi-hijri-today
+  category: date
+  prompt: "wach men nhar lyoum f lhijri?"
+  expect: {tool: date_info, script: arabizi, contains_any: ["1448"]}
+
+- id: date-arabic-today
+  category: date
+  prompt: "شحال التاريخ ليوم بالهجري؟"
+  expect: {tool: date_info, script: arabic, contains_any: ["1448"]}
+
+- id: date-french-convert
+  category: date
+  prompt: "Le 2027-02-08 correspond à quelle date hijri ?"
+  expect: {tool: date_info, args: {date: "2027-02-08"}, script: latin}
+
+- id: date-english-ramadan
+  category: date
+  prompt: "Convert hijri date 1448-09-01 to gregorian"
+  expect: {tool: date_info, args: {date: "1448-09-01", calendar: hijri}, script: latin}
+
+- id: calc-arabizi
+  category: calculator
+  prompt: "chhal ydir 1500*12?"
+  expect: {tool: calculator, script: arabizi, numbers: [18000]}
+
+- id: calc-french-words
+  category: calculator
+  prompt: "Combien font 250 plus 40 ?"
+  expect: {tool: calculator, script: latin, numbers: [290]}
+
+- id: calc-arabic
+  category: calculator
+  prompt: "احسبلي 3500 × 4"
+  expect: {tool: calculator, script: arabic, numbers: [14000]}
+
+- id: calc-percent
+  category: calculator
+  prompt: "15% * 8000 = ?"
+  expect: {tool: calculator, script: latin, numbers: [1200]}
+
+- id: chat-greeting-arabizi
+  category: no_tool
+  prompt: "salam khoya, labas?"
+  expect: {tool: null, script: arabizi}
+
+- id: chat-thanks-arabic
+  category: no_tool
+  prompt: "يعطيك الصحة خويا"
+  expect: {tool: null, script: arabic}
+
+- id: chat-greeting-french
+  category: no_tool
+  prompt: "Bonjour, tu peux m'aider ?"
+  expect: {tool: null, script: latin}
+
+- id: memory-followup-city
+  category: memory
+  history: ["chhal sa3a lmaghreb f Oran?"]
+  prompt: "w f Annaba?"
+  expect: {tool: prayer_times, args: {city: Annaba}, script: arabizi}
+
+- id: memory-followup-weather-arabic
+  category: memory
+  history: ["الجو كيفاش في وهران؟"]
+  prompt: "وفي سطيف؟"
+  expect: {tool: weather, args: {city: Sétif}, script: arabic}
