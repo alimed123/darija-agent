@@ -17,6 +17,8 @@ class ToolCall(BaseModel):
     name: str
     arguments: dict[str, Any] = Field(default_factory=dict)
     raw_arguments: str | None = None  # set when the model produced invalid JSON
+    # Provider-specific fields that must be echoed back (e.g. Gemini thought_signature).
+    extra: dict[str, Any] = Field(default_factory=dict)
 
     def to_openai(self) -> dict[str, Any]:
         args = (
@@ -28,6 +30,7 @@ class ToolCall(BaseModel):
             "id": self.id,
             "type": "function",
             "function": {"name": self.name, "arguments": args},
+            **self.extra,
         }
 
 

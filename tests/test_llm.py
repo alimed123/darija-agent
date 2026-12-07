@@ -102,6 +102,35 @@ async def test_request_shape_and_parsing() -> None:
     assert "sk-secret" not in repr(p)
 
 
+async def test_tool_call_extra_fields_are_echoed() -> None:
+    """Gemini requires thought_signature (in extra_content) to be sent back with the tool call."""
+
+    def handler(req: httpx.Request) -> httpx.Response:
+        return httpx.Response(
+            200,
+            json=completion(
+                {
+                    "content": None,
+                    "tool_calls": [
+                        {
+                            "id": "c1",
+                            "type": "function",
+                            "function": {"name": "weather", "arguments": '{"city": "Oran"}'},
+                            "extra_content": {"google": {"thought_signature": "sig-abc"}},
+                        }
+                    ],
+                }
+            ),
+        )
+
+    resp = await make(handler).complete([Message.user("x")], [SPEC])
+    tc = resp.message.tool_calls[0]
+    assert tc.extra == {"extra_content": {"google": {"thought_signature": "sig-abc"}}}
+    echoed = tc.to_openai()
+    assert echoed["extra_content"] == {"google": {"thought_signature": "sig-abc"}}
+    assert echoed["function"]["name"] == "weather"
+
+
 async def test_no_tools_omits_tool_fields() -> None:
     def handler(req: httpx.Request) -> httpx.Response:
         assert "tools" not in json.loads(req.content)

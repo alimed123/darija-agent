@@ -140,13 +140,17 @@ class OpenAICompatProvider:
         for i, tc in enumerate(msg.get("tool_calls") or []):
             fn = tc.get("function", {})
             raw = fn.get("arguments") or "{}"
+            extra = {k: v for k, v in tc.items() if k not in {"id", "type", "function", "index"}}
             try:
                 args = json.loads(raw) if isinstance(raw, str) else dict(raw)
                 if not isinstance(args, dict):
                     raise ValueError("arguments must be an object")
                 calls.append(
                     ToolCall(
-                        id=tc.get("id") or f"call_{i}", name=fn.get("name", ""), arguments=args
+                        id=tc.get("id") or f"call_{i}",
+                        name=fn.get("name", ""),
+                        arguments=args,
+                        extra=extra,
                     )
                 )
             except (ValueError, TypeError):
@@ -155,6 +159,7 @@ class OpenAICompatProvider:
                         id=tc.get("id") or f"call_{i}",
                         name=fn.get("name", ""),
                         raw_arguments=str(raw),
+                        extra=extra,
                     )
                 )
         usage = data.get("usage") or {}
