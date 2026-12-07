@@ -1,0 +1,23 @@
+{
+ "base": "DZD",
+ "source": "open.er-api.com (ExchangeRate-API open access) snapshot",
+ "as_of": "2026-12-07",
+ "note": "Official interbank reference rates; the informal (square) market rate in Algeria is typically much higher and is not covered.",
+ "rates": {
+  "EUR": 0.006663,
+  "USD": 0.007205,
+  "GBP": 0.005556,
+  "CAD": 0.010269,
+  "CHF": 0.006147,
+  "TND": 0.022302,
+  "MAD": 0.073331,
+  "SAR": 0.027017,
+  "AED": 0.026459,
+  "QAR": 0.026224,
+  "TRY": 0.367207,
+  "CNY": 0.048083,
+  "JPY": 1.159106,
+  "EGP": 0.388548,
+  "LYD": 0.046705
+ }
+}

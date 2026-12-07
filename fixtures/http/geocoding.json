@@ -1,0 +1,97 @@
+[
+ {
+  "url": "https://geocoding-api.open-meteo.com/v1/search",
+  "params": {
+   "count": "1",
+   "format": "json",
+   "language": "fr",
+   "name": "Bou Saada"
+  },
+  "response": {
+   "results": [
+    {
+     "id": 2502385,
+     "name": "Bou Saâda",
+     "latitude": 35.20855,
+     "longitude": 4.17402,
+     "elevation": 611.0,
+     "feature_code": "PPL",
+     "country_code": "DZ",
+     "admin1_id": 2486682,
+     "admin2_id": 2502382,
+     "admin3_id": 2502383,
+     "timezone": "Africa/Algiers",
+     "population": 111787,
+     "country_id": 2589581,
+     "country": "Algérie",
+     "admin1": "M'Sila",
+     "admin2": "Daïra de Bou Saâda",
+     "admin3": "Commune de Bou Saâda"
+    }
+   ],
+   "generationtime_ms": 0.09715557
+  }
+ },
+ {
+  "url": "https://api.open-meteo.com/v1/forecast",
+  "params": {
+   "current": "temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m",
+   "daily": "weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max",
+   "forecast_days": "1",
+   "latitude": "35.20855",
+   "longitude": "4.17402",
+   "timezone": "Africa/Algiers"
+  },
+  "response": {
+   "latitude": 35.173843,
+   "longitude": 4.1777678,
+   "generationtime_ms": 0.19979476928710938,
+   "utc_offset_seconds": 3600,
+   "timezone": "Africa/Algiers",
+   "timezone_abbreviation": "GMT+1",
+   "elevation": 620.0,
+   "current_units": {
+    "time": "iso8601",
+    "interval": "seconds",
+    "temperature_2m": "°C",
+    "apparent_temperature": "°C",
+    "relative_humidity_2m": "%",
+    "weather_code": "wmo code",
+    "wind_speed_10m": "km/h"
+   },
+   "current": {
+    "time": "2026-12-07T19:30",
+    "interval": 900,
+    "temperature_2m": 7.7,
+    "apparent_temperature": 4.3,
+    "relative_humidity_2m": 56,
+    "weather_code": 0,
+    "wind_speed_10m": 8.2
+   },
+   "daily_units": {
+    "time": "iso8601",
+    "weather_code": "wmo code",
+    "temperature_2m_max": "°C",
+    "temperature_2m_min": "°C",
+    "precipitation_probability_max": "%"
+   },
+   "daily": {
+    "time": [
+     "2026-12-07"
+    ],
+    "weather_code": [
+     1
+    ],
+    "temperature_2m_max": [
+     13.0
+    ],
+    "temperature_2m_min": [
+     2.6
+    ],
+    "precipitation_probability_max": [
+     0
+    ]
+   }
+  }
+ }
+]

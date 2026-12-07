@@ -1,0 +1,1135 @@
+[
+ {
+  "url": "https://api.aladhan.com/v1/timings/07-12-2026",
+  "params": {
+   "latitude": "36.754",
+   "longitude": "3.059",
+   "method": "19"
+  },
+  "response": {
+   "code": 200,
+   "status": "OK",
+   "data": {
+    "timings": {
+     "Fajr": "06:15",
+     "Sunrise": "07:47",
+     "Dhuhr": "12:39",
+     "Asr": "15:14",
+     "Sunset": "17:31",
+     "Maghrib": "17:31",
+     "Isha": "18:58",
+     "Imsak": "06:05",
+     "Midnight": "00:39",
+     "Firstthird": "22:17",
+     "Lastthird": "03:02"
+    },
+    "date": {
+     "readable": "07 Dec 2026",
+     "timestamp": "1796623200",
+     "hijri": {
+      "date": "27-06-1448",
+      "format": "DD-MM-YYYY",
+      "day": "27",
+      "weekday": {
+       "en": "Al Athnayn",
+       "ar": "الاثنين"
+      },
+      "month": {
+       "number": 6,
+       "en": "Jumādá al-ākhirah",
+       "ar": "جُمادى الآخرة",
+       "days": 29
+      },
+      "year": "1448",
+      "designation": {
+       "abbreviated": "AH",
+       "expanded": "Anno Hegirae"
+      },
+      "holidays": [],
+      "adjustedHolidays": [],
+      "method": "HJCoSA"
+     },
+     "gregorian": {
+      "date": "07-12-2026",
+      "format": "DD-MM-YYYY",
+      "day": "07",
+      "weekday": {
+       "en": "Monday"
+      },
+      "month": {
+       "number": 12,
+       "en": "December"
+      },
+      "year": "2026",
+      "designation": {
+       "abbreviated": "AD",
+       "expanded": "Anno Domini"
+      },
+      "lunarSighting": false
+     }
+    },
+    "meta": {
+     "latitude": 36.754,
+     "longitude": 3.059,
+     "timezone": "Africa/Algiers",
+     "method": {
+      "id": 19,
+      "name": "Algeria",
+      "params": {
+       "Fajr": 18,
+       "Isha": 17
+      },
+      "location": {
+       "latitude": 36.753768,
+       "longitude": 3.0587561
+      }
+     },
+     "latitudeAdjustmentMethod": "ANGLE_BASED",
+     "midnightMode": "STANDARD",
+     "school": "STANDARD",
+     "offset": {
+      "Imsak": 0,
+      "Fajr": 0,
+      "Sunrise": 0,
+      "Dhuhr": 0,
+      "Asr": 0,
+      "Maghrib": 0,
+      "Sunset": 0,
+      "Isha": 0,
+      "Midnight": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "url": "https://api.aladhan.com/v1/timings/07-12-2026",
+  "params": {
+   "latitude": "36.9",
+   "longitude": "7.766",
+   "method": "19"
+  },
+  "response": {
+   "code": 200,
+   "status": "OK",
+   "data": {
+    "timings": {
+     "Fajr": "05:56",
+     "Sunrise": "07:28",
+     "Dhuhr": "12:20",
+     "Asr": "14:54",
+     "Sunset": "17:12",
+     "Maghrib": "17:12",
+     "Isha": "18:39",
+     "Imsak": "05:46",
+     "Midnight": "00:20",
+     "Firstthird": "21:58",
+     "Lastthird": "02:43"
+    },
+    "date": {
+     "readable": "07 Dec 2026",
+     "timestamp": "1796623200",
+     "hijri": {
+      "date": "27-06-1448",
+      "format": "DD-MM-YYYY",
+      "day": "27",
+      "weekday": {
+       "en": "Al Athnayn",
+       "ar": "الاثنين"
+      },
+      "month": {
+       "number": 6,
+       "en": "Jumādá al-ākhirah",
+       "ar": "جُمادى الآخرة",
+       "days": 29
+      },
+      "year": "1448",
+      "designation": {
+       "abbreviated": "AH",
+       "expanded": "Anno Hegirae"
+      },
+      "holidays": [],
+      "adjustedHolidays": [],
+      "method": "HJCoSA"
+     },
+     "gregorian": {
+      "date": "07-12-2026",
+      "format": "DD-MM-YYYY",
+      "day": "07",
+      "weekday": {
+       "en": "Monday"
+      },
+      "month": {
+       "number": 12,
+       "en": "December"
+      },
+      "year": "2026",
+      "designation": {
+       "abbreviated": "AD",
+       "expanded": "Anno Domini"
+      },
+      "lunarSighting": false
+     }
+    },
+    "meta": {
+     "latitude": 36.9,
+     "longitude": 7.766,
+     "timezone": "Africa/Algiers",
+     "method": {
+      "id": 19,
+      "name": "Algeria",
+      "params": {
+       "Fajr": 18,
+       "Isha": 17
+      },
+      "location": {
+       "latitude": 36.753768,
+       "longitude": 3.0587561
+      }
+     },
+     "latitudeAdjustmentMethod": "ANGLE_BASED",
+     "midnightMode": "STANDARD",
+     "school": "STANDARD",
+     "offset": {
+      "Imsak": 0,
+      "Fajr": 0,
+      "Sunrise": 0,
+      "Dhuhr": 0,
+      "Asr": 0,
+      "Maghrib": 0,
+      "Sunset": 0,
+      "Isha": 0,
+      "Midnight": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "url": "https://api.aladhan.com/v1/timings/07-12-2026",
+  "params": {
+   "latitude": "36.751",
+   "longitude": "5.084",
+   "method": "19"
+  },
+  "response": {
+   "code": 200,
+   "status": "OK",
+   "data": {
+    "timings": {
+     "Fajr": "06:06",
+     "Sunrise": "07:39",
+     "Dhuhr": "12:31",
+     "Asr": "15:05",
+     "Sunset": "17:23",
+     "Maghrib": "17:23",
+     "Isha": "18:50",
+     "Imsak": "05:56",
+     "Midnight": "00:31",
+     "Firstthird": "22:08",
+     "Lastthird": "02:54"
+    },
+    "date": {
+     "readable": "07 Dec 2026",
+     "timestamp": "1796623200",
+     "hijri": {
+      "date": "27-06-1448",
+      "format": "DD-MM-YYYY",
+      "day": "27",
+      "weekday": {
+       "en": "Al Athnayn",
+       "ar": "الاثنين"
+      },
+      "month": {
+       "number": 6,
+       "en": "Jumādá al-ākhirah",
+       "ar": "جُمادى الآخرة",
+       "days": 29
+      },
+      "year": "1448",
+      "designation": {
+       "abbreviated": "AH",
+       "expanded": "Anno Hegirae"
+      },
+      "holidays": [],
+      "adjustedHolidays": [],
+      "method": "HJCoSA"
+     },
+     "gregorian": {
+      "date": "07-12-2026",
+      "format": "DD-MM-YYYY",
+      "day": "07",
+      "weekday": {
+       "en": "Monday"
+      },
+      "month": {
+       "number": 12,
+       "en": "December"
+      },
+      "year": "2026",
+      "designation": {
+       "abbreviated": "AD",
+       "expanded": "Anno Domini"
+      },
+      "lunarSighting": false
+     }
+    },
+    "meta": {
+     "latitude": 36.751,
+     "longitude": 5.084,
+     "timezone": "Africa/Algiers",
+     "method": {
+      "id": 19,
+      "name": "Algeria",
+      "params": {
+       "Fajr": 18,
+       "Isha": 17
+      },
+      "location": {
+       "latitude": 36.753768,
+       "longitude": 3.0587561
+      }
+     },
+     "latitudeAdjustmentMethod": "ANGLE_BASED",
+     "midnightMode": "STANDARD",
+     "school": "STANDARD",
+     "offset": {
+      "Imsak": 0,
+      "Fajr": 0,
+      "Sunrise": 0,
+      "Dhuhr": 0,
+      "Asr": 0,
+      "Maghrib": 0,
+      "Sunset": 0,
+      "Isha": 0,
+      "Midnight": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "url": "https://api.aladhan.com/v1/timings/07-12-2026",
+  "params": {
+   "latitude": "36.365",
+   "longitude": "6.615",
+   "method": "19"
+  },
+  "response": {
+   "code": 200,
+   "status": "OK",
+   "data": {
+    "timings": {
+     "Fajr": "06:00",
+     "Sunrise": "07:32",
+     "Dhuhr": "12:25",
+     "Asr": "15:00",
+     "Sunset": "17:18",
+     "Maghrib": "17:18",
+     "Isha": "18:45",
+     "Imsak": "05:50",
+     "Midnight": "00:25",
+     "Firstthird": "22:03",
+     "Lastthird": "02:47"
+    },
+    "date": {
+     "readable": "07 Dec 2026",
+     "timestamp": "1796623200",
+     "hijri": {
+      "date": "27-06-1448",
+      "format": "DD-MM-YYYY",
+      "day": "27",
+      "weekday": {
+       "en": "Al Athnayn",
+       "ar": "الاثنين"
+      },
+      "month": {
+       "number": 6,
+       "en": "Jumādá al-ākhirah",
+       "ar": "جُمادى الآخرة",
+       "days": 29
+      },
+      "year": "1448",
+      "designation": {
+       "abbreviated": "AH",
+       "expanded": "Anno Hegirae"
+      },
+      "holidays": [],
+      "adjustedHolidays": [],
+      "method": "HJCoSA"
+     },
+     "gregorian": {
+      "date": "07-12-2026",
+      "format": "DD-MM-YYYY",
+      "day": "07",
+      "weekday": {
+       "en": "Monday"
+      },
+      "month": {
+       "number": 12,
+       "en": "December"
+      },
+      "year": "2026",
+      "designation": {
+       "abbreviated": "AD",
+       "expanded": "Anno Domini"
+      },
+      "lunarSighting": false
+     }
+    },
+    "meta": {
+     "latitude": 36.365,
+     "longitude": 6.615,
+     "timezone": "Africa/Algiers",
+     "method": {
+      "id": 19,
+      "name": "Algeria",
+      "params": {
+       "Fajr": 18,
+       "Isha": 17
+      },
+      "location": {
+       "latitude": 36.753768,
+       "longitude": 3.0587561
+      }
+     },
+     "latitudeAdjustmentMethod": "ANGLE_BASED",
+     "midnightMode": "STANDARD",
+     "school": "STANDARD",
+     "offset": {
+      "Imsak": 0,
+      "Fajr": 0,
+      "Sunrise": 0,
+      "Dhuhr": 0,
+      "Asr": 0,
+      "Maghrib": 0,
+      "Sunset": 0,
+      "Isha": 0,
+      "Midnight": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "url": "https://api.aladhan.com/v1/timings/07-12-2026",
+  "params": {
+   "latitude": "32.49",
+   "longitude": "3.674",
+   "method": "19"
+  },
+  "response": {
+   "code": 200,
+   "status": "OK",
+   "data": {
+    "timings": {
+     "Fajr": "06:06",
+     "Sunrise": "07:34",
+     "Dhuhr": "12:37",
+     "Asr": "15:21",
+     "Sunset": "17:40",
+     "Maghrib": "17:40",
+     "Isha": "19:02",
+     "Imsak": "05:56",
+     "Midnight": "00:37",
+     "Firstthird": "22:18",
+     "Lastthird": "02:56"
+    },
+    "date": {
+     "readable": "07 Dec 2026",
+     "timestamp": "1796623200",
+     "hijri": {
+      "date": "27-06-1448",
+      "format": "DD-MM-YYYY",
+      "day": "27",
+      "weekday": {
+       "en": "Al Athnayn",
+       "ar": "الاثنين"
+      },
+      "month": {
+       "number": 6,
+       "en": "Jumādá al-ākhirah",
+       "ar": "جُمادى الآخرة",
+       "days": 29
+      },
+      "year": "1448",
+      "designation": {
+       "abbreviated": "AH",
+       "expanded": "Anno Hegirae"
+      },
+      "holidays": [],
+      "adjustedHolidays": [],
+      "method": "HJCoSA"
+     },
+     "gregorian": {
+      "date": "07-12-2026",
+      "format": "DD-MM-YYYY",
+      "day": "07",
+      "weekday": {
+       "en": "Monday"
+      },
+      "month": {
+       "number": 12,
+       "en": "December"
+      },
+      "year": "2026",
+      "designation": {
+       "abbreviated": "AD",
+       "expanded": "Anno Domini"
+      },
+      "lunarSighting": false
+     }
+    },
+    "meta": {
+     "latitude": 32.49,
+     "longitude": 3.674,
+     "timezone": "Africa/Algiers",
+     "method": {
+      "id": 19,
+      "name": "Algeria",
+      "params": {
+       "Fajr": 18,
+       "Isha": 17
+      },
+      "location": {
+       "latitude": 36.753768,
+       "longitude": 3.0587561
+      }
+     },
+     "latitudeAdjustmentMethod": "ANGLE_BASED",
+     "midnightMode": "STANDARD",
+     "school": "STANDARD",
+     "offset": {
+      "Imsak": 0,
+      "Fajr": 0,
+      "Sunrise": 0,
+      "Dhuhr": 0,
+      "Asr": 0,
+      "Maghrib": 0,
+      "Sunset": 0,
+      "Isha": 0,
+      "Midnight": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "url": "https://api.aladhan.com/v1/timings/07-12-2026",
+  "params": {
+   "latitude": "35.697",
+   "longitude": "-0.633",
+   "method": "19"
+  },
+  "response": {
+   "code": 200,
+   "status": "OK",
+   "data": {
+    "timings": {
+     "Fajr": "06:28",
+     "Sunrise": "07:59",
+     "Dhuhr": "12:54",
+     "Asr": "15:31",
+     "Sunset": "17:49",
+     "Maghrib": "17:49",
+     "Isha": "19:15",
+     "Imsak": "06:18",
+     "Midnight": "00:54",
+     "Firstthird": "22:32",
+     "Lastthird": "03:16"
+    },
+    "date": {
+     "readable": "07 Dec 2026",
+     "timestamp": "1796623200",
+     "hijri": {
+      "date": "27-06-1448",
+      "format": "DD-MM-YYYY",
+      "day": "27",
+      "weekday": {
+       "en": "Al Athnayn",
+       "ar": "الاثنين"
+      },
+      "month": {
+       "number": 6,
+       "en": "Jumādá al-ākhirah",
+       "ar": "جُمادى الآخرة",
+       "days": 29
+      },
+      "year": "1448",
+      "designation": {
+       "abbreviated": "AH",
+       "expanded": "Anno Hegirae"
+      },
+      "holidays": [],
+      "adjustedHolidays": [],
+      "method": "HJCoSA"
+     },
+     "gregorian": {
+      "date": "07-12-2026",
+      "format": "DD-MM-YYYY",
+      "day": "07",
+      "weekday": {
+       "en": "Monday"
+      },
+      "month": {
+       "number": 12,
+       "en": "December"
+      },
+      "year": "2026",
+      "designation": {
+       "abbreviated": "AD",
+       "expanded": "Anno Domini"
+      },
+      "lunarSighting": false
+     }
+    },
+    "meta": {
+     "latitude": 35.697,
+     "longitude": -0.633,
+     "timezone": "Africa/Algiers",
+     "method": {
+      "id": 19,
+      "name": "Algeria",
+      "params": {
+       "Fajr": 18,
+       "Isha": 17
+      },
+      "location": {
+       "latitude": 36.753768,
+       "longitude": 3.0587561
+      }
+     },
+     "latitudeAdjustmentMethod": "ANGLE_BASED",
+     "midnightMode": "STANDARD",
+     "school": "STANDARD",
+     "offset": {
+      "Imsak": 0,
+      "Fajr": 0,
+      "Sunrise": 0,
+      "Dhuhr": 0,
+      "Asr": 0,
+      "Maghrib": 0,
+      "Sunset": 0,
+      "Isha": 0,
+      "Midnight": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "url": "https://api.aladhan.com/v1/timings/07-12-2026",
+  "params": {
+   "latitude": "31.95",
+   "longitude": "5.325",
+   "method": "19"
+  },
+  "response": {
+   "code": 200,
+   "status": "OK",
+   "data": {
+    "timings": {
+     "Fajr": "05:59",
+     "Sunrise": "07:26",
+     "Dhuhr": "12:30",
+     "Asr": "15:16",
+     "Sunset": "17:34",
+     "Maghrib": "17:34",
+     "Isha": "18:56",
+     "Imsak": "05:49",
+     "Midnight": "00:30",
+     "Firstthird": "22:11",
+     "Lastthird": "02:49"
+    },
+    "date": {
+     "readable": "07 Dec 2026",
+     "timestamp": "1796623200",
+     "hijri": {
+      "date": "27-06-1448",
+      "format": "DD-MM-YYYY",
+      "day": "27",
+      "weekday": {
+       "en": "Al Athnayn",
+       "ar": "الاثنين"
+      },
+      "month": {
+       "number": 6,
+       "en": "Jumādá al-ākhirah",
+       "ar": "جُمادى الآخرة",
+       "days": 29
+      },
+      "year": "1448",
+      "designation": {
+       "abbreviated": "AH",
+       "expanded": "Anno Hegirae"
+      },
+      "holidays": [],
+      "adjustedHolidays": [],
+      "method": "HJCoSA"
+     },
+     "gregorian": {
+      "date": "07-12-2026",
+      "format": "DD-MM-YYYY",
+      "day": "07",
+      "weekday": {
+       "en": "Monday"
+      },
+      "month": {
+       "number": 12,
+       "en": "December"
+      },
+      "year": "2026",
+      "designation": {
+       "abbreviated": "AD",
+       "expanded": "Anno Domini"
+      },
+      "lunarSighting": false
+     }
+    },
+    "meta": {
+     "latitude": 31.95,
+     "longitude": 5.325,
+     "timezone": "Africa/Algiers",
+     "method": {
+      "id": 19,
+      "name": "Algeria",
+      "params": {
+       "Fajr": 18,
+       "Isha": 17
+      },
+      "location": {
+       "latitude": 36.753768,
+       "longitude": 3.0587561
+      }
+     },
+     "latitudeAdjustmentMethod": "ANGLE_BASED",
+     "midnightMode": "STANDARD",
+     "school": "STANDARD",
+     "offset": {
+      "Imsak": 0,
+      "Fajr": 0,
+      "Sunrise": 0,
+      "Dhuhr": 0,
+      "Asr": 0,
+      "Maghrib": 0,
+      "Sunset": 0,
+      "Isha": 0,
+      "Midnight": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "url": "https://api.aladhan.com/v1/timings/07-12-2026",
+  "params": {
+   "latitude": "36.19",
+   "longitude": "5.41",
+   "method": "19"
+  },
+  "response": {
+   "code": 200,
+   "status": "OK",
+   "data": {
+    "timings": {
+     "Fajr": "06:04",
+     "Sunrise": "07:36",
+     "Dhuhr": "12:30",
+     "Asr": "15:06",
+     "Sunset": "17:23",
+     "Maghrib": "17:23",
+     "Isha": "18:50",
+     "Imsak": "05:54",
+     "Midnight": "00:30",
+     "Firstthird": "22:08",
+     "Lastthird": "02:52"
+    },
+    "date": {
+     "readable": "07 Dec 2026",
+     "timestamp": "1796623200",
+     "hijri": {
+      "date": "27-06-1448",
+      "format": "DD-MM-YYYY",
+      "day": "27",
+      "weekday": {
+       "en": "Al Athnayn",
+       "ar": "الاثنين"
+      },
+      "month": {
+       "number": 6,
+       "en": "Jumādá al-ākhirah",
+       "ar": "جُمادى الآخرة",
+       "days": 29
+      },
+      "year": "1448",
+      "designation": {
+       "abbreviated": "AH",
+       "expanded": "Anno Hegirae"
+      },
+      "holidays": [],
+      "adjustedHolidays": [],
+      "method": "HJCoSA"
+     },
+     "gregorian": {
+      "date": "07-12-2026",
+      "format": "DD-MM-YYYY",
+      "day": "07",
+      "weekday": {
+       "en": "Monday"
+      },
+      "month": {
+       "number": 12,
+       "en": "December"
+      },
+      "year": "2026",
+      "designation": {
+       "abbreviated": "AD",
+       "expanded": "Anno Domini"
+      },
+      "lunarSighting": false
+     }
+    },
+    "meta": {
+     "latitude": 36.19,
+     "longitude": 5.41,
+     "timezone": "Africa/Algiers",
+     "method": {
+      "id": 19,
+      "name": "Algeria",
+      "params": {
+       "Fajr": 18,
+       "Isha": 17
+      },
+      "location": {
+       "latitude": 36.753768,
+       "longitude": 3.0587561
+      }
+     },
+     "latitudeAdjustmentMethod": "ANGLE_BASED",
+     "midnightMode": "STANDARD",
+     "school": "STANDARD",
+     "offset": {
+      "Imsak": 0,
+      "Fajr": 0,
+      "Sunrise": 0,
+      "Dhuhr": 0,
+      "Asr": 0,
+      "Maghrib": 0,
+      "Sunset": 0,
+      "Isha": 0,
+      "Midnight": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "url": "https://api.aladhan.com/v1/timings/07-12-2026",
+  "params": {
+   "latitude": "22.785",
+   "longitude": "5.523",
+   "method": "19"
+  },
+  "response": {
+   "code": 200,
+   "status": "OK",
+   "data": {
+    "timings": {
+     "Fajr": "05:46",
+     "Sunrise": "07:06",
+     "Dhuhr": "12:29",
+     "Asr": "15:33",
+     "Sunset": "17:53",
+     "Maghrib": "17:53",
+     "Isha": "19:08",
+     "Imsak": "05:36",
+     "Midnight": "00:29",
+     "Firstthird": "22:17",
+     "Lastthird": "02:41"
+    },
+    "date": {
+     "readable": "07 Dec 2026",
+     "timestamp": "1796623200",
+     "hijri": {
+      "date": "27-06-1448",
+      "format": "DD-MM-YYYY",
+      "day": "27",
+      "weekday": {
+       "en": "Al Athnayn",
+       "ar": "الاثنين"
+      },
+      "month": {
+       "number": 6,
+       "en": "Jumādá al-ākhirah",
+       "ar": "جُمادى الآخرة",
+       "days": 29
+      },
+      "year": "1448",
+      "designation": {
+       "abbreviated": "AH",
+       "expanded": "Anno Hegirae"
+      },
+      "holidays": [],
+      "adjustedHolidays": [],
+      "method": "HJCoSA"
+     },
+     "gregorian": {
+      "date": "07-12-2026",
+      "format": "DD-MM-YYYY",
+      "day": "07",
+      "weekday": {
+       "en": "Monday"
+      },
+      "month": {
+       "number": 12,
+       "en": "December"
+      },
+      "year": "2026",
+      "designation": {
+       "abbreviated": "AD",
+       "expanded": "Anno Domini"
+      },
+      "lunarSighting": false
+     }
+    },
+    "meta": {
+     "latitude": 22.785,
+     "longitude": 5.523,
+     "timezone": "Africa/Algiers",
+     "method": {
+      "id": 19,
+      "name": "Algeria",
+      "params": {
+       "Fajr": 18,
+       "Isha": 17
+      },
+      "location": {
+       "latitude": 36.753768,
+       "longitude": 3.0587561
+      }
+     },
+     "latitudeAdjustmentMethod": "ANGLE_BASED",
+     "midnightMode": "STANDARD",
+     "school": "STANDARD",
+     "offset": {
+      "Imsak": 0,
+      "Fajr": 0,
+      "Sunrise": 0,
+      "Dhuhr": 0,
+      "Asr": 0,
+      "Maghrib": 0,
+      "Sunset": 0,
+      "Isha": 0,
+      "Midnight": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "url": "https://api.aladhan.com/v1/timings/07-12-2026",
+  "params": {
+   "latitude": "36.712",
+   "longitude": "4.046",
+   "method": "19"
+  },
+  "response": {
+   "code": 200,
+   "status": "OK",
+   "data": {
+    "timings": {
+     "Fajr": "06:11",
+     "Sunrise": "07:43",
+     "Dhuhr": "12:35",
+     "Asr": "15:10",
+     "Sunset": "17:28",
+     "Maghrib": "17:28",
+     "Isha": "18:55",
+     "Imsak": "06:01",
+     "Midnight": "00:35",
+     "Firstthird": "22:13",
+     "Lastthird": "02:58"
+    },
+    "date": {
+     "readable": "07 Dec 2026",
+     "timestamp": "1796623200",
+     "hijri": {
+      "date": "27-06-1448",
+      "format": "DD-MM-YYYY",
+      "day": "27",
+      "weekday": {
+       "en": "Al Athnayn",
+       "ar": "الاثنين"
+      },
+      "month": {
+       "number": 6,
+       "en": "Jumādá al-ākhirah",
+       "ar": "جُمادى الآخرة",
+       "days": 29
+      },
+      "year": "1448",
+      "designation": {
+       "abbreviated": "AH",
+       "expanded": "Anno Hegirae"
+      },
+      "holidays": [],
+      "adjustedHolidays": [],
+      "method": "HJCoSA"
+     },
+     "gregorian": {
+      "date": "07-12-2026",
+      "format": "DD-MM-YYYY",
+      "day": "07",
+      "weekday": {
+       "en": "Monday"
+      },
+      "month": {
+       "number": 12,
+       "en": "December"
+      },
+      "year": "2026",
+      "designation": {
+       "abbreviated": "AD",
+       "expanded": "Anno Domini"
+      },
+      "lunarSighting": false
+     }
+    },
+    "meta": {
+     "latitude": 36.712,
+     "longitude": 4.046,
+     "timezone": "Africa/Algiers",
+     "method": {
+      "id": 19,
+      "name": "Algeria",
+      "params": {
+       "Fajr": 18,
+       "Isha": 17
+      },
+      "location": {
+       "latitude": 36.753768,
+       "longitude": 3.0587561
+      }
+     },
+     "latitudeAdjustmentMethod": "ANGLE_BASED",
+     "midnightMode": "STANDARD",
+     "school": "STANDARD",
+     "offset": {
+      "Imsak": 0,
+      "Fajr": 0,
+      "Sunrise": 0,
+      "Dhuhr": 0,
+      "Asr": 0,
+      "Maghrib": 0,
+      "Sunset": 0,
+      "Isha": 0,
+      "Midnight": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "url": "https://api.aladhan.com/v1/timings/07-12-2026",
+  "params": {
+   "latitude": "34.878",
+   "longitude": "-1.315",
+   "method": "19"
+  },
+  "response": {
+   "code": 200,
+   "status": "OK",
+   "data": {
+    "timings": {
+     "Fajr": "06:30",
+     "Sunrise": "08:00",
+     "Dhuhr": "12:57",
+     "Asr": "15:36",
+     "Sunset": "17:54",
+     "Maghrib": "17:54",
+     "Isha": "19:19",
+     "Imsak": "06:20",
+     "Midnight": "00:57",
+     "Firstthird": "22:36",
+     "Lastthird": "03:18"
+    },
+    "date": {
+     "readable": "07 Dec 2026",
+     "timestamp": "1796623200",
+     "hijri": {
+      "date": "27-06-1448",
+      "format": "DD-MM-YYYY",
+      "day": "27",
+      "weekday": {
+       "en": "Al Athnayn",
+       "ar": "الاثنين"
+      },
+      "month": {
+       "number": 6,
+       "en": "Jumādá al-ākhirah",
+       "ar": "جُمادى الآخرة",
+       "days": 29
+      },
+      "year": "1448",
+      "designation": {
+       "abbreviated": "AH",
+       "expanded": "Anno Hegirae"
+      },
+      "holidays": [],
+      "adjustedHolidays": [],
+      "method": "HJCoSA"
+     },
+     "gregorian": {
+      "date": "07-12-2026",
+      "format": "DD-MM-YYYY",
+      "day": "07",
+      "weekday": {
+       "en": "Monday"
+      },
+      "month": {
+       "number": 12,
+       "en": "December"
+      },
+      "year": "2026",
+      "designation": {
+       "abbreviated": "AD",
+       "expanded": "Anno Domini"
+      },
+      "lunarSighting": false
+     }
+    },
+    "meta": {
+     "latitude": 34.878,
+     "longitude": -1.315,
+     "timezone": "Africa/Algiers",
+     "method": {
+      "id": 19,
+      "name": "Algeria",
+      "params": {
+       "Fajr": 18,
+       "Isha": 17
+      },
+      "location": {
+       "latitude": 36.753768,
+       "longitude": 3.0587561
+      }
+     },
+     "latitudeAdjustmentMethod": "ANGLE_BASED",
+     "midnightMode": "STANDARD",
+     "school": "STANDARD",
+     "offset": {
+      "Imsak": 0,
+      "Fajr": 0,
+      "Sunrise": 0,
+      "Dhuhr": 0,
+      "Asr": 0,
+      "Maghrib": 0,
+      "Sunset": 0,
+      "Isha": 0,
+      "Midnight": 0
+     }
+    }
+   }
+  }
+ }
+]
