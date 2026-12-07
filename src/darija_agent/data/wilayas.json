@@ -1,0 +1,675 @@
+{
+ "source": "58 wilayas of Algeria per the 2019 administrative division (Law 19-12). Coordinates are approximate positions of each wilaya capital.",
+ "wilayas": [
+  {
+   "code": 1,
+   "name": "Adrar",
+   "name_ar": "أدرار",
+   "capital": "Adrar",
+   "latitude": 27.874,
+   "longitude": -0.294,
+   "aliases": []
+  },
+  {
+   "code": 2,
+   "name": "Chlef",
+   "name_ar": "الشلف",
+   "capital": "Chlef",
+   "latitude": 36.165,
+   "longitude": 1.334,
+   "aliases": [
+    "Echlef",
+    "Ech Cheliff",
+    "Orleansville"
+   ]
+  },
+  {
+   "code": 3,
+   "name": "Laghouat",
+   "name_ar": "الأغواط",
+   "capital": "Laghouat",
+   "latitude": 33.8,
+   "longitude": 2.865,
+   "aliases": [
+    "Lghouat",
+    "Laghwat"
+   ]
+  },
+  {
+   "code": 4,
+   "name": "Oum El Bouaghi",
+   "name_ar": "أم البواقي",
+   "capital": "Oum El Bouaghi",
+   "latitude": 35.877,
+   "longitude": 7.113,
+   "aliases": [
+    "Oum el Bouaghi",
+    "OEB"
+   ]
+  },
+  {
+   "code": 5,
+   "name": "Batna",
+   "name_ar": "باتنة",
+   "capital": "Batna",
+   "latitude": 35.556,
+   "longitude": 6.174,
+   "aliases": []
+  },
+  {
+   "code": 6,
+   "name": "Béjaïa",
+   "name_ar": "بجاية",
+   "capital": "Béjaïa",
+   "latitude": 36.751,
+   "longitude": 5.084,
+   "aliases": [
+    "Bejaia",
+    "Bgayet",
+    "Vgayet",
+    "Bougie"
+   ]
+  },
+  {
+   "code": 7,
+   "name": "Biskra",
+   "name_ar": "بسكرة",
+   "capital": "Biskra",
+   "latitude": 34.85,
+   "longitude": 5.728,
+   "aliases": []
+  },
+  {
+   "code": 8,
+   "name": "Béchar",
+   "name_ar": "بشار",
+   "capital": "Béchar",
+   "latitude": 31.617,
+   "longitude": -2.217,
+   "aliases": [
+    "Bechar"
+   ]
+  },
+  {
+   "code": 9,
+   "name": "Blida",
+   "name_ar": "البليدة",
+   "capital": "Blida",
+   "latitude": 36.47,
+   "longitude": 2.828,
+   "aliases": [
+    "Lblida",
+    "El Blida"
+   ]
+  },
+  {
+   "code": 10,
+   "name": "Bouira",
+   "name_ar": "البويرة",
+   "capital": "Bouira",
+   "latitude": 36.375,
+   "longitude": 3.902,
+   "aliases": [
+    "Tubirett"
+   ]
+  },
+  {
+   "code": 11,
+   "name": "Tamanrasset",
+   "name_ar": "تمنراست",
+   "capital": "Tamanrasset",
+   "latitude": 22.785,
+   "longitude": 5.523,
+   "aliases": [
+    "Tam",
+    "Tamanghasset"
+   ]
+  },
+  {
+   "code": 12,
+   "name": "Tébessa",
+   "name_ar": "تبسة",
+   "capital": "Tébessa",
+   "latitude": 35.404,
+   "longitude": 8.124,
+   "aliases": [
+    "Tebessa",
+    "Tbessa"
+   ]
+  },
+  {
+   "code": 13,
+   "name": "Tlemcen",
+   "name_ar": "تلمسان",
+   "capital": "Tlemcen",
+   "latitude": 34.878,
+   "longitude": -1.315,
+   "aliases": [
+    "Tlemsen"
+   ]
+  },
+  {
+   "code": 14,
+   "name": "Tiaret",
+   "name_ar": "تيارت",
+   "capital": "Tiaret",
+   "latitude": 35.371,
+   "longitude": 1.317,
+   "aliases": [
+    "Tihert"
+   ]
+  },
+  {
+   "code": 15,
+   "name": "Tizi Ouzou",
+   "name_ar": "تيزي وزو",
+   "capital": "Tizi Ouzou",
+   "latitude": 36.712,
+   "longitude": 4.046,
+   "aliases": [
+    "Tizi",
+    "Tizi Wezzu"
+   ]
+  },
+  {
+   "code": 16,
+   "name": "Alger",
+   "name_ar": "الجزائر",
+   "capital": "Alger",
+   "latitude": 36.754,
+   "longitude": 3.059,
+   "aliases": [
+    "Algiers",
+    "Algier",
+    "Dzair",
+    "Dzayer",
+    "Ldzayer",
+    "El Djazair",
+    "Djazair",
+    "Alger Centre"
+   ]
+  },
+  {
+   "code": 17,
+   "name": "Djelfa",
+   "name_ar": "الجلفة",
+   "capital": "Djelfa",
+   "latitude": 34.673,
+   "longitude": 3.263,
+   "aliases": [
+    "Jelfa",
+    "Ljelfa"
+   ]
+  },
+  {
+   "code": 18,
+   "name": "Jijel",
+   "name_ar": "جيجل",
+   "capital": "Jijel",
+   "latitude": 36.82,
+   "longitude": 5.766,
+   "aliases": [
+    "Djidjelli"
+   ]
+  },
+  {
+   "code": 19,
+   "name": "Sétif",
+   "name_ar": "سطيف",
+   "capital": "Sétif",
+   "latitude": 36.19,
+   "longitude": 5.41,
+   "aliases": [
+    "Setif",
+    "Stif"
+   ]
+  },
+  {
+   "code": 20,
+   "name": "Saïda",
+   "name_ar": "سعيدة",
+   "capital": "Saïda",
+   "latitude": 34.83,
+   "longitude": 0.152,
+   "aliases": [
+    "Saida"
+   ]
+  },
+  {
+   "code": 21,
+   "name": "Skikda",
+   "name_ar": "سكيكدة",
+   "capital": "Skikda",
+   "latitude": 36.876,
+   "longitude": 6.907,
+   "aliases": [
+    "Philippeville"
+   ]
+  },
+  {
+   "code": 22,
+   "name": "Sidi Bel Abbès",
+   "name_ar": "سيدي بلعباس",
+   "capital": "Sidi Bel Abbès",
+   "latitude": 35.19,
+   "longitude": -0.63,
+   "aliases": [
+    "Sidi Bel Abbes",
+    "SBA",
+    "Bel Abbes",
+    "Belabbes"
+   ]
+  },
+  {
+   "code": 23,
+   "name": "Annaba",
+   "name_ar": "عنابة",
+   "capital": "Annaba",
+   "latitude": 36.9,
+   "longitude": 7.766,
+   "aliases": [
+    "3annaba",
+    "Bone"
+   ]
+  },
+  {
+   "code": 24,
+   "name": "Guelma",
+   "name_ar": "قالمة",
+   "capital": "Guelma",
+   "latitude": 36.462,
+   "longitude": 7.426,
+   "aliases": [
+    "Galma"
+   ]
+  },
+  {
+   "code": 25,
+   "name": "Constantine",
+   "name_ar": "قسنطينة",
+   "capital": "Constantine",
+   "latitude": 36.365,
+   "longitude": 6.615,
+   "aliases": [
+    "Qsentina",
+    "9sentina",
+    "Ksentina",
+    "Qacentina"
+   ]
+  },
+  {
+   "code": 26,
+   "name": "Médéa",
+   "name_ar": "المدية",
+   "capital": "Médéa",
+   "latitude": 36.264,
+   "longitude": 2.753,
+   "aliases": [
+    "Medea",
+    "Lmdia",
+    "Lemdia"
+   ]
+  },
+  {
+   "code": 27,
+   "name": "Mostaganem",
+   "name_ar": "مستغانم",
+   "capital": "Mostaganem",
+   "latitude": 35.931,
+   "longitude": 0.089,
+   "aliases": [
+    "Mosta",
+    "Mestghanem"
+   ]
+  },
+  {
+   "code": 28,
+   "name": "M'Sila",
+   "name_ar": "المسيلة",
+   "capital": "M'Sila",
+   "latitude": 35.705,
+   "longitude": 4.542,
+   "aliases": [
+    "Msila",
+    "Lmsila"
+   ]
+  },
+  {
+   "code": 29,
+   "name": "Mascara",
+   "name_ar": "معسكر",
+   "capital": "Mascara",
+   "latitude": 35.397,
+   "longitude": 0.14,
+   "aliases": [
+    "M3asker",
+    "Mouaskar",
+    "Mascar"
+   ]
+  },
+  {
+   "code": 30,
+   "name": "Ouargla",
+   "name_ar": "ورقلة",
+   "capital": "Ouargla",
+   "latitude": 31.95,
+   "longitude": 5.325,
+   "aliases": [
+    "Wargla",
+    "Wer9la",
+    "Ouargla"
+   ]
+  },
+  {
+   "code": 31,
+   "name": "Oran",
+   "name_ar": "وهران",
+   "capital": "Oran",
+   "latitude": 35.697,
+   "longitude": -0.633,
+   "aliases": [
+    "Wahran",
+    "Whran",
+    "Wehran",
+    "Ouahran"
+   ]
+  },
+  {
+   "code": 32,
+   "name": "El Bayadh",
+   "name_ar": "البيض",
+   "capital": "El Bayadh",
+   "latitude": 33.683,
+   "longitude": 1.017,
+   "aliases": [
+    "Bayadh",
+    "Lbayadh"
+   ]
+  },
+  {
+   "code": 33,
+   "name": "Illizi",
+   "name_ar": "إليزي",
+   "capital": "Illizi",
+   "latitude": 26.483,
+   "longitude": 8.467,
+   "aliases": []
+  },
+  {
+   "code": 34,
+   "name": "Bordj Bou Arréridj",
+   "name_ar": "برج بوعريريج",
+   "capital": "Bordj Bou Arréridj",
+   "latitude": 36.073,
+   "longitude": 4.761,
+   "aliases": [
+    "Bordj Bou Arreridj",
+    "BBA",
+    "Bordj"
+   ]
+  },
+  {
+   "code": 35,
+   "name": "Boumerdès",
+   "name_ar": "بومرداس",
+   "capital": "Boumerdès",
+   "latitude": 36.766,
+   "longitude": 3.477,
+   "aliases": [
+    "Boumerdes",
+    "Boumerdas"
+   ]
+  },
+  {
+   "code": 36,
+   "name": "El Tarf",
+   "name_ar": "الطارف",
+   "capital": "El Tarf",
+   "latitude": 36.767,
+   "longitude": 8.313,
+   "aliases": [
+    "Tarf"
+   ]
+  },
+  {
+   "code": 37,
+   "name": "Tindouf",
+   "name_ar": "تندوف",
+   "capital": "Tindouf",
+   "latitude": 27.671,
+   "longitude": -8.147,
+   "aliases": []
+  },
+  {
+   "code": 38,
+   "name": "Tissemsilt",
+   "name_ar": "تيسمسيلت",
+   "capital": "Tissemsilt",
+   "latitude": 35.607,
+   "longitude": 1.811,
+   "aliases": []
+  },
+  {
+   "code": 39,
+   "name": "El Oued",
+   "name_ar": "الوادي",
+   "capital": "El Oued",
+   "latitude": 33.368,
+   "longitude": 6.867,
+   "aliases": [
+    "Oued Souf",
+    "Souf",
+    "Loued"
+   ]
+  },
+  {
+   "code": 40,
+   "name": "Khenchela",
+   "name_ar": "خنشلة",
+   "capital": "Khenchela",
+   "latitude": 35.436,
+   "longitude": 7.143,
+   "aliases": []
+  },
+  {
+   "code": 41,
+   "name": "Souk Ahras",
+   "name_ar": "سوق أهراس",
+   "capital": "Souk Ahras",
+   "latitude": 36.286,
+   "longitude": 7.951,
+   "aliases": [
+    "Souk Ahrass"
+   ]
+  },
+  {
+   "code": 42,
+   "name": "Tipaza",
+   "name_ar": "تيبازة",
+   "capital": "Tipaza",
+   "latitude": 36.589,
+   "longitude": 2.447,
+   "aliases": [
+    "Tipasa"
+   ]
+  },
+  {
+   "code": 43,
+   "name": "Mila",
+   "name_ar": "ميلة",
+   "capital": "Mila",
+   "latitude": 36.45,
+   "longitude": 6.264,
+   "aliases": []
+  },
+  {
+   "code": 44,
+   "name": "Aïn Defla",
+   "name_ar": "عين الدفلى",
+   "capital": "Aïn Defla",
+   "latitude": 36.264,
+   "longitude": 1.968,
+   "aliases": [
+    "Ain Defla"
+   ]
+  },
+  {
+   "code": 45,
+   "name": "Naâma",
+   "name_ar": "النعامة",
+   "capital": "Naâma",
+   "latitude": 33.267,
+   "longitude": -0.317,
+   "aliases": [
+    "Naama"
+   ]
+  },
+  {
+   "code": 46,
+   "name": "Aïn Témouchent",
+   "name_ar": "عين تموشنت",
+   "capital": "Aïn Témouchent",
+   "latitude": 35.297,
+   "longitude": -1.14,
+   "aliases": [
+    "Ain Temouchent"
+   ]
+  },
+  {
+   "code": 47,
+   "name": "Ghardaïa",
+   "name_ar": "غرداية",
+   "capital": "Ghardaïa",
+   "latitude": 32.49,
+   "longitude": 3.674,
+   "aliases": [
+    "Ghardaia",
+    "Taghardayt"
+   ]
+  },
+  {
+   "code": 48,
+   "name": "Relizane",
+   "name_ar": "غليزان",
+   "capital": "Relizane",
+   "latitude": 35.737,
+   "longitude": 0.556,
+   "aliases": [
+    "Ghilizane",
+    "Ighil Izane"
+   ]
+  },
+  {
+   "code": 49,
+   "name": "Timimoun",
+   "name_ar": "تيميمون",
+   "capital": "Timimoun",
+   "latitude": 29.263,
+   "longitude": 0.231,
+   "aliases": []
+  },
+  {
+   "code": 50,
+   "name": "Bordj Badji Mokhtar",
+   "name_ar": "برج باجي مختار",
+   "capital": "Bordj Badji Mokhtar",
+   "latitude": 21.328,
+   "longitude": 0.955,
+   "aliases": [
+    "BBM"
+   ]
+  },
+  {
+   "code": 51,
+   "name": "Ouled Djellal",
+   "name_ar": "أولاد جلال",
+   "capital": "Ouled Djellal",
+   "latitude": 34.42,
+   "longitude": 5.07,
+   "aliases": [
+    "Ouled Jellal"
+   ]
+  },
+  {
+   "code": 52,
+   "name": "Béni Abbès",
+   "name_ar": "بني عباس",
+   "capital": "Béni Abbès",
+   "latitude": 30.131,
+   "longitude": -2.167,
+   "aliases": [
+    "Beni Abbes"
+   ]
+  },
+  {
+   "code": 53,
+   "name": "In Salah",
+   "name_ar": "عين صالح",
+   "capital": "In Salah",
+   "latitude": 27.197,
+   "longitude": 2.483,
+   "aliases": [
+    "Ain Salah"
+   ]
+  },
+  {
+   "code": 54,
+   "name": "In Guezzam",
+   "name_ar": "عين قزام",
+   "capital": "In Guezzam",
+   "latitude": 19.567,
+   "longitude": 5.767,
+   "aliases": [
+    "Ain Guezzam"
+   ]
+  },
+  {
+   "code": 55,
+   "name": "Touggourt",
+   "name_ar": "تقرت",
+   "capital": "Touggourt",
+   "latitude": 33.105,
+   "longitude": 6.058,
+   "aliases": [
+    "Tougourt",
+    "Tuggurt"
+   ]
+  },
+  {
+   "code": 56,
+   "name": "Djanet",
+   "name_ar": "جانت",
+   "capital": "Djanet",
+   "latitude": 24.554,
+   "longitude": 9.485,
+   "aliases": [
+    "Janet"
+   ]
+  },
+  {
+   "code": 57,
+   "name": "El M'Ghair",
+   "name_ar": "المغير",
+   "capital": "El M'Ghair",
+   "latitude": 33.95,
+   "longitude": 5.92,
+   "aliases": [
+    "El Meghaier",
+    "Mghair"
+   ]
+  },
+  {
+   "code": 58,
+   "name": "El Meniaa",
+   "name_ar": "المنيعة",
+   "capital": "El Meniaa",
+   "latitude": 30.58,
+   "longitude": 2.88,
+   "aliases": [
+    "El Menia",
+    "El Goléa",
+    "El Golea"
+   ]
+  }
+ ]
+}
