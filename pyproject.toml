@@ -25,6 +25,7 @@ dependencies = [
     "typer>=0.12",
     "pyyaml>=6.0",
     "hijridate>=2.5",
+    "tzdata; sys_platform == 'win32'",  # zoneinfo data for Africa/Algiers on Windows
 ]
 
 [project.optional-dependencies]
