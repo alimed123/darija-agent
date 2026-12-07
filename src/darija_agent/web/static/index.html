@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ar-DZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darija Agent · وكيل الدارجة</title>
+<style>
+  :root {
+    --bg: #0f1412; --panel: #161d1a; --line: #24302b; --text: #e8efe9; --muted: #8fa39a;
+    --green: #2fb36d; --green-d: #1f7a4b; --red: #d9534f; --user: #1f3a2d; --bot: #1b2420;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", "Noto Sans", "Noto Naskh Arabic", Tahoma, sans-serif; }
+  .app { max-width: 880px; margin: 0 auto; min-height: 100vh; display: flex; flex-direction: column; }
+  header { display: flex; align-items: center; gap: 12px; padding: 18px 20px; border-bottom: 1px solid var(--line); }
+  .logo { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center;
+    background: linear-gradient(135deg, var(--green) 50%, #f4f4f4 50%); color: var(--red); font-weight: 800; }
+  h1 { font-size: 18px; margin: 0; }
+  .sub { color: var(--muted); font-size: 13px; }
+  .badge { margin-inline-start: auto; font: 12px var(--mono); color: var(--muted); border: 1px solid var(--line);
+    padding: 4px 8px; border-radius: 999px; white-space: nowrap; }
+  .badge.mock { color: #f0c36d; border-color: #5a4a22; }
+  main { flex: 1; padding: 20px; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; }
+  .msg { max-width: 82%; padding: 10px 14px; border-radius: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .user { align-self: flex-end; background: var(--user); border-end-end-radius: 4px; }
+  .bot { align-self: flex-start; background: var(--bot); border: 1px solid var(--line); border-end-start-radius: 4px; }
+  .meta { margin-top: 6px; font: 12px var(--mono); color: var(--muted); display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; }
+  .chip.err { color: var(--red); }
+  details { margin-top: 6px; }
+  summary { cursor: pointer; color: var(--muted); font-size: 12px; }
+  .steps { font: 12px/1.5 var(--mono); color: #b9c8c0; direction: ltr; text-align: left; margin: 6px 0 0; padding: 0; list-style: none; }
+  .steps li { padding: 3px 0; border-top: 1px dashed var(--line); }
+  .k-llm { color: #c58af9; } .k-tool { color: #f0c36d; } .k-final { color: var(--green); } .k-error { color: var(--red); }
+  .examples { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 20px 12px; }
+  .examples button { background: transparent; color: var(--text); border: 1px solid var(--line); border-radius: 999px;
+    padding: 6px 12px; cursor: pointer; font: inherit; font-size: 14px; }
+  .examples button:hover { border-color: var(--green); }
+  form { display: flex; gap: 10px; padding: 14px 20px 20px; border-top: 1px solid var(--line); }
+  textarea { flex: 1; resize: none; background: var(--panel); color: var(--text); border: 1px solid var(--line);
+    border-radius: 12px; padding: 12px; font: inherit; min-height: 50px; }
+  textarea:focus { outline: 2px solid var(--green-d); }
+  .send { background: var(--green); color: #04140b; font-weight: 700; border: 0; border-radius: 12px; padding: 0 18px; cursor: pointer; }
+  .send:disabled { opacity: .5; cursor: wait; }
+  .ghost { background: transparent; color: var(--muted); border: 1px solid var(--line); border-radius: 12px; padding: 0 12px; cursor: pointer; }
+  .empty { color: var(--muted); text-align: center; margin: auto; max-width: 520px; }
+  .empty p { margin: 6px 0; }
+  footer { text-align: center; color: var(--muted); font-size: 12px; padding: 0 0 14px; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="logo">☪</div>
+    <div>
+      <h1>Darija Agent · <span dir="rtl">وكيل الدارجة</span></h1>
+      <div class="sub">Algerian Darija · Arabizi · français — prayer times, weather, DZD rates, wilayas</div>
+    </div>
+    <span id="badge" class="badge">…</span>
+  </header>
+  <main id="log">
+    <div class="empty" id="empty">
+      <p dir="rtl" style="font-size:20px">أهلا! ڨولي واش تحب، بالدارجة ولا بالعربية ولا بالفرنسية.</p>
+      <p>Ktebli b darja, b l3arbiya wla en français.</p>
+    </div>
+  </main>
+  <div class="examples" id="examples"></div>
+  <form id="form" autocomplete="off">
+    <textarea id="input" dir="auto" placeholder="wesh khoya, chhal sa3a lmaghreb f Oran?" rows="1"></textarea>
+    <button class="ghost" type="button" id="reset" title="Clear memory">↺</button>
+    <button class="send" id="send" type="submit">Send</button>
+  </form>
+  <footer>Open source · <a href="https://github.com/alimed123/darija-agent">github.com/alimed123/darija-agent</a></footer>
+</div>
+<script>
+const EXAMPLES = [
+  "wesh khoya, chhal sa3a l3cha f Oran?",
+  "الجو كيفاش في قسنطينة ليوم؟",
+  "chhal 100 euro b dinar?",
+  "Quel est le code de la wilaya de Tizi Ouzou ?",
+  "wach men nhar lyoum f lhijri?",
+  "احسبلي 3500 × 4",
+];
+const log = document.getElementById("log"), input = document.getElementById("input");
+const send = document.getElementById("send"), form = document.getElementById("form");
+let sessionId = sessionStorage.getItem("darija-session");
+
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+function scroll() { log.scrollTop = log.scrollHeight; window.scrollTo(0, document.body.scrollHeight); }
+
+function describe(ev) {
+  const d = ev.data || {}, ms = ev.duration_ms != null ? ` ${Math.round(ev.duration_ms)} ms` : "";
+  if (ev.kind === "turn_start") return ["k-llm", `turn · script=${d.style.script} lang=${d.style.language}`];
+  if (ev.kind === "llm") {
+    const calls = (d.tool_calls || []).map(c => `${c.name}(${JSON.stringify(c.arguments)})`).join(", ");
+    return ["k-llm", `llm → ${calls || "answer"}${ms}`];
+  }
+  if (ev.kind === "tool") return ["k-tool", `tool ${d.name} ${d.ok ? "ok" : "error"}${ms}`];
+  if (ev.kind === "final") return ["k-final", `reply${ms}${d.script_converted ? " (script converted)" : ""}`];
+  return ["k-error", `error ${d.error}`];
+}
+
+function addUser(text) {
+  document.getElementById("empty")?.remove();
+  const m = el("div", "msg user", text); m.dir = "auto"; log.appendChild(m); scroll();
+}
+
+function addBot(res) {
+  const m = el("div", "msg bot"); const body = el("div", null, res.reply); body.dir = res.rtl ? "rtl" : "auto";
+  m.appendChild(body);
+  const meta = el("div", "meta");
+  meta.appendChild(el("span", "chip", res.script));
+  for (const t of res.tools) meta.appendChild(el("span", "chip" + (t.ok ? "" : " err"), `🛠 ${t.name}`));
+  if (res.error) meta.appendChild(el("span", "chip err", "fallback"));
+  m.appendChild(meta);
+  const det = el("details"); det.appendChild(el("summary", null, `trace · ${res.trace.length} steps`));
+  const ul = el("ul", "steps");
+  for (const ev of res.trace) { const [cls, txt] = describe(ev); ul.appendChild(el("li", cls, txt)); }
+  det.appendChild(ul); m.appendChild(det);
+  log.appendChild(m); scroll();
+}
+
+async function ask(text) {
+  addUser(text); send.disabled = true;
+  try {
+    const r = await fetch("api/chat", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ message: text, session_id: sessionId }) });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    const res = await r.json(); sessionId = res.session_id; sessionStorage.setItem("darija-session", sessionId);
+    addBot(res);
+  } catch (e) {
+    addBot({ reply: `⚠️ ${e.message}`, script: "error", tools: [], trace: [], rtl: false, error: true });
+  } finally { send.disabled = false; input.focus(); }
+}
+
+form.addEventListener("submit", e => { e.preventDefault(); const t = input.value.trim(); if (t) { input.value = ""; ask(t); } });
+input.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } });
+document.getElementById("reset").addEventListener("click", async () => {
+  if (sessionId) await fetch("api/reset", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ session_id: sessionId }) });
+  log.innerHTML = ""; log.appendChild(el("div", "empty", "↺ memory cleared"));
+});
+const ex = document.getElementById("examples");
+for (const t of EXAMPLES) { const b = el("button", null, t); b.type = "button"; b.dir = "auto"; b.onclick = () => ask(t); ex.appendChild(b); }
+fetch("api/info").then(r => r.json()).then(i => {
+  const b = document.getElementById("badge"); b.textContent = `${i.provider} · ${i.model}`;
+  if (i.mock) { b.classList.add("mock"); b.title = "Deterministic offline mock provider (no LLM). Set GEMINI_API_KEY etc. for a real model."; }
+});
+</script>
+</body>
+</html>
